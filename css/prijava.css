@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: sans-serif;
+    overflow-x: hidden;
+    width: 100vw;
+}
+
+:root {
+    --linear-gradient: linear-gradient(to right, rgb(220, 109, 40), rgb(176, 220, 32));
+    --valid-color: green;
+    --invalid-color: red;
+    --focus-color: yellow;
+    --gold-box-shadow: 0 0 3rem .5rem gold;
+}
+
+.log-reg-background {
+    background-image: url('../SUPIT_-_projektni_zadatak_-_materijali_za_izradu/img/dark-background-abstract-background-network-3d-background-2560x1440-8324.png');
+    height: auto;
+    background-position: center;
+    background-size: cover;
+    padding: 25rem 0 15rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10rem;
+}
+
+.log-reg-container {
+    min-height: 51rem;
+    width: clamp(35rem, 40%, 55rem);
+    border-radius: 5rem;
+    backdrop-filter: blur(1.75rem);
+    box-shadow: var(--gold-box-shadow);
+}
+
+.log-reg-form {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 5rem;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.log-reg-form div {
+    width: auto;
+    height: auto;
+    background: var(--linear-gradient);
+    background-clip: text;
+}
+
+.log-reg-form h1 {
+    color: transparent;
+    letter-spacing: .5rem;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    margin-bottom: 5rem;
+}
+
+.log-reg-form label {
+    font-size: 1.6rem;
+    align-self: flex-start;
+}
+
+.log-reg-form input {
+    width: 100%;
+    border-radius: 10rem;
+    min-height: 3rem;
+    background-color: rgba(233, 201, 45, 0.093);
+    border: none;
+    caret-color: goldenrod;
+    padding-left: 1rem;
+    color: goldenrod;
+}
+
+.log-reg-form input:not(:placeholder-shown):valid {
+    outline: .2rem solid var(--valid-color);
+}
+
+.log-reg-form input:not(:placeholder-shown):invalid {
+    outline: .2rem solid var(--invalid-color);
+}
+
+.log-reg-form input:focus:invalid {
+    outline: .2rem solid var(--focus-color);
+}
+
+.log-reg-form input:focus:valid {
+    outline: .2rem solid var(--focus-color);
+}
+
+.log-reg-form button {
+    color: black;
+    background-image: var(--linear-gradient);
+    border: none;
+    margin-top: 2rem;
+    padding: 1rem 3rem;
+    font-size: 1.6rem;
+    font-weight: bold;
+    border-radius: 10rem;
+    text-transform: uppercase;
+    letter-spacing: .2rem;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.log-reg-form button:hover {
+    color: white;
+    cursor: pointer;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85));
+}
+
+.log-reg-form button::after {
+    content: '';
+    border-radius: 10rem;
+    background-image: var(--linear-gradient);
+    width: 107%;
+    height: 125%;
+    position: absolute;
+    z-index: -1;
+}
+
+.log-reg-form p {
+    margin-top: 3rem;
+    font-size: 1.6rem;
+}
+
+.log-reg-form #registration-btn,
+#login-btn {
+    color: goldenrod;
+    margin-left: .5rem;
+    cursor: pointer;
+}
+
+.log {
+    display: block;
+}
+
+.reg {
+    display: none;
+}
+
+.reg h1 {
+    letter-spacing: .2rem;
+}
+
+.message {
+    margin-top: 1rem;
+    list-style: none;
+    font-size: 1.6rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.message-item-green {
+    color: rgb(0, 194, 0);
+}
+
+.message-item-red {
+    color: red;
+}

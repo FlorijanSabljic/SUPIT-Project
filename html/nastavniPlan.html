@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nastavni plan</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/nastavniPlan.css">
+    <link rel="stylesheet" href="../css/kontaktForma.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../jquery-ui-themes-1.14.1/jqueryThemes/themes/sunny/theme.css">
+</head>
+
+<body>
+    <header class="header">
+        <ul class="header-menu header-menu-left">
+            <li><a href="prijava.html">Prijavi se</a></li>
+            <li><a href="prvaStranica.html">Početna</a></li>
+            <li><a href="oNama.html">O nama</a></li>
+            <li><a href="novosti.html">Novosti</a></li>
+            <li><a id="contact-info" href="#">Kontakt</a></li>
+            <li><a id="nastavni-plan" href="nastavniPlan.html">Nastavni plan</a></li>
+        </ul>
+
+        <button class="ddmenu-left ddmenu">Open</button>
+
+        <ul class="ddmenu-left-resp">
+            <li><button class="ddmenu-left-close">Close</button></li>
+            <li><a href="prijava.html">Prijavi se</a></li>
+            <li><a href="prvaStranica.html">Početna</a></li>
+            <li><a href="oNama.html">O nama</a></li>
+            <li><a href="novosti.html">Novosti</a></li>
+            <li><a id="contact-info-resp" href="#">Kontakt</a></li>
+            <li><a id="nastavni-plan-resp" href="nastavniPlan.html">Nastavni plan</a></li>
+        </ul>
+    </header>
+
+    <div class="onama-animation">
+        <h1>Nastavni plan</h1>
+    </div>
+    <div class="container-for-grid">
+        <div class="nastavni-plan-container">
+            <div class="nastavni-plan-item nastavni-plan-forma">
+                <form action="https://www.fulek.com/data/api/supit/curriculum-list/hr" method="post">
+                    <label for="naziv-kolegija.txt">Naziv kolegija:</label>
+                    <input class="upisi-kolegij" type="text" id="naziv-kolegija.txt"
+                        placeholder="Započnite unos naziva kolegija..." autofocus>
+                    <button class="add-subject" type="button">Dodaj predmet</button>
+                </form>
+            </div>
+            <div class="nastavni-plan-item nastavni-plan-add">
+                <ul class="add-list">
+                    <li class="heading-list-item first-last-item">
+                        <div>Kolegij</div>
+                        <div>
+                            <div>ECTS</div>
+                            <div>Sati</div>
+                            <div>Predavanja</div>
+                            <div>Vježbe</div>
+                            <div>Tip</div>
+                        </div>
+                    </li>
+                    <li class="subjects-container">
+                        <ul class="subjects"></ul>
+                    </li>
+                    <li class="total first-last-item">
+                        <div>Ukupno</div>
+                        <div>
+                            <div id="ects-ukupno">11</div>
+                            <div id="sati-ukupno">120</div>
+                            <div id="predavanja-ukupno">4</div>
+                            <div id="vjezbe-ukupno">4</div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>Budi izvrstan u onom što voliš</p>
+        <p>Zaiskri</p>
+    </div>
+
+    <div class="kontakt-container">
+        <h1>Kontaktirajte nas</h1>
+        <form action="https://www.fulek.com/mvc/supit/project-contact-form" method="get">
+
+            <label for="fullname.txt">Puno ime</label>
+            <input required class="validation" type="text" name="FullName" id="fullname.txt" minlength="5"
+                placeholder="Unesite ime i prezime...">
+
+            <label for="e-mail.txt">E-mail</label>
+            <input required class="validation" type="email" name="Email" id="e-mail.txt" minlength="5"
+                placeholder="Unesite e-mail...">
+
+            <label for="vaznost-poruke-opt">Važnost poruke</label>
+            <select name="Importance" id="vaznost-poruke-opt">
+                <option value="visoka">Visoka</option>
+                <option value="niska">Niska</option>
+            </select>
+
+            <label for="textarea.txt">Poruka</label>
+            <textarea class="txt" name="Message" id="poruka.txt"></textarea>
+
+            <label for="obavijesti" class="label-obavijesti">Želim primati obavijesti</label>
+            <input type="checkbox" id="obavijesti" name="ReceiveNewsletter">
+
+            <input class="posalji" type="submit" value="Pošalji">
+            <input class="odustani" type="button" value="Odustani">
+        </form>
+    </div>
+
+    <script src="../js/nastavniPlan.js"></script>
+    <script src="../js/kontaktForma.js"></script>
+    <script src="../js/nastavniPlanJQuery.js"></script>
+    <script src="../js/token.js"></script>
+    <script src="../js/ddmenu-jQquery.js"></script>
+</body>
+
+</html>

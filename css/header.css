@@ -1,0 +1,226 @@
+.header {
+    width: 100%;
+    height: 10rem;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    z-index: 10;
+    margin-bottom: 10rem;
+}
+
+.header-menu {
+    width: 70rem;
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    position: absolute;
+
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+#nastavni-plan {
+    display: none;
+    transform: translateY(.1rem);
+}
+
+#nastavni-plan-resp {
+    display: none;
+}
+
+.header-menu li {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.header-menu a {
+    text-decoration: none;
+    color: wheat;
+    display: flex;
+    align-items: center;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+.header-menu-left li:first-of-type a::after {
+    content: '🔐';
+    margin-left: .2rem;
+}
+
+.header-menu-left li:nth-of-type(2) a::after {
+    content: '🏠';
+    margin-left: .2rem;
+}
+
+.header-menu-left li:nth-of-type(3) a::after {
+    content: '💭';
+    margin-left: .2rem;
+}
+
+.header-menu-left li:nth-of-type(4) a::after {
+    content: '❗';
+    margin-left: .2rem;
+}
+
+.header-menu-left li:nth-of-type(5) a::after {
+    content: '✉';
+    margin-left: .5rem;
+}
+
+.header-menu a:hover {
+    color: rgb(224, 224, 21);
+}
+
+.header-menu-right {
+    right: 2rem;
+    width: 50rem;
+    transform: translate(55rem, -50%);
+    animation: DesniMeniAnimacija 500ms ease-in-out forwards 800ms;
+}
+
+.header-menu-left {
+    left: 2rem;
+}
+
+.header-menu-right a {
+    color: orange;
+}
+
+.ddmenu {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    display: none;
+    background-color: rgba(227, 152, 11, 0.471);
+    color: white;
+    border: .2rem solid rgb(237, 110, 5);
+    padding: 1rem 2rem;
+    text-transform: uppercase;
+    letter-spacing: .2rem;
+    cursor: pointer;
+}
+
+.ddmenu-right {
+    right: 2rem;
+}
+
+.ddmenu-left {
+    left: 2rem;
+}
+
+/*
+
+Drop-down menu left
+
+*/
+
+.ddmenu-left-resp,
+.ddmenu-right-resp {
+    display: flex;
+    list-style: none;
+    background-color: black;
+    width: clamp(10rem, 12%, 15rem);
+    min-height: 20rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding-block: 1rem;
+    display: none;
+
+    position: fixed;
+    top: 0;
+}
+
+/* Right drop-down menu */
+
+.ddmenu-right-resp li a:hover {
+    cursor: pointer;
+    color: yellow;
+}
+
+.ddmenu-right-resp {
+    right: 0;
+}
+
+.ddmenu-right-resp li {
+    width: 100%;
+    height: fit-content;
+    padding-block: .5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ddmenu-right-resp li a {
+    font-size: 1.4rem;
+    color: orange;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.ddmenu-right-resp li button {
+    background-color: rgba(227, 152, 11, 0.471);
+    color: white;
+    border: .2rem solid rgb(237, 110, 5);
+    padding: .5rem;
+    text-transform: uppercase;
+    letter-spacing: .2rem;
+    cursor: pointer;
+}
+
+/* Left drop-down menu */
+
+.ddmenu-left-resp {
+    left: 0;
+}
+
+.ddmenu-left-resp li {
+    width: 100%;
+    height: fit-content;
+    padding-block: .5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ddmenu-left-resp li a {
+    font-size: 1.4rem;
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.ddmenu-left-resp li a:hover {
+    cursor: pointer;
+    color: yellow;
+}
+
+.ddmenu-left-resp li button {
+    background-color: rgba(227, 152, 11, 0.471);
+    color: white;
+    border: .2rem solid rgb(237, 110, 5);
+    padding: .5rem;
+    text-transform: uppercase;
+    letter-spacing: .2rem;
+    cursor: pointer;
+}
+
+@keyframes DesniMeniAnimacija {
+    to {
+        transform: translate(1rem, -50%);
+    }
+}
+
+@media (width < 1170px) {
+    .ddmenu {
+        display: unset;
+    }
+
+    .header-menu {
+        display: none;
+    }
+}

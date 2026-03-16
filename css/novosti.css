@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: sans-serif;
+    overflow-x: hidden;
+    height: 100vh;
+    width: 100vw;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    margin-bottom: 0;
+}
+
+.novosti-animation {
+    height: 8rem;
+    width: 50%;
+    border-bottom: .35rem solid gold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: auto;
+
+    animation: NovostiAnimacijaNaslova 500ms ease-in forwards;
+}
+
+.novosti-animation h1 {
+    font-size: 3rem;
+}
+
+.flex-container {
+    background-color: var(--text-background);
+    margin-top: 5rem;
+    height: auto;
+    padding-block: 5rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0;
+
+    animation: GapAnimacija 1000ms ease forwards;
+}
+
+.flex-container .flex-item {
+    width: 22rem;
+    height: 22rem;
+    border: 1rem solid rgb(247, 239, 239);
+    border-radius: 100%;
+    background-position: center;
+    background-size: cover;
+    transform: scale(0);
+    box-shadow: 0 0 .5rem .5rem rgb(209, 200, 200);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    transition: box-shadow 300ms ease;
+    animation: NovostiKrugoviAnimacija 1000ms ease forwards;
+}
+
+.flex-container .flex-item:hover {
+    cursor: pointer;
+    box-shadow: 0 0 2rem 1rem gold;
+}
+
+.flex-container .flex-item p {
+    font-weight: bold;
+}
+
+.flex-container .flex-item p:first-child {
+    color: yellow;
+    font-size: 1.6rem;
+}
+
+.flex-container .flex-item p:last-child {
+    color: #ffffff;
+    font-size: 1.4rem;
+    width: 80%;
+}
+
+.flex-container .item1 {
+    background-image: url('../SUPIT_-_projektni_zadatak_-_materijali_za_izradu/img/novost1.jpg');
+}
+
+.flex-container .item2 {
+    background-image: url('../SUPIT_-_projektni_zadatak_-_materijali_za_izradu/img/novost2.jpg');
+}
+
+.flex-container .item3 {
+    background-image: url('../SUPIT_-_projektni_zadatak_-_materijali_za_izradu/img/novost3.jpg');
+}
+
+@keyframes NovostiKrugoviAnimacija {
+    to {
+        transform: scale(1);
+    }
+}
+
+@keyframes GapAnimacija {
+    to {
+        gap: 10rem;
+    }
+}
+
+@keyframes NovostiAnimacijaNaslova {
+    to {
+        transform: translateY(1rem);
+    }
+}

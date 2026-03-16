@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRVA STRANICA</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/prvaStranica.css">
+    <link rel="stylesheet" href="../css/kontaktForma.css">
+</head>
+
+<body>
+    <header class="header">
+        <ul class="header-menu header-menu-left">
+            <li><a href="prijava.html">Prijavi se</a></li>
+            <li><a href="prvaStranica.html">Početna</a></li>
+            <li><a href="oNama.html">O nama</a></li>
+            <li><a href="novosti.html">Novosti</a></li>
+            <li><a id="contact-info" href="#">Kontakt</a></li>
+            <li><a id="nastavni-plan" href="nastavniPlan.html">Nastavni plan</a></li>
+        </ul>
+
+        <button class="ddmenu-left ddmenu">Open</button>
+
+        <ul class="ddmenu-left-resp">
+            <li><button class="ddmenu-left-close">Close</button></li>
+            <li><a href="prijava.html">Prijavi se</a></li>
+            <li><a href="prvaStranica.html">Početna</a></li>
+            <li><a href="oNama.html">O nama</a></li>
+            <li><a href="novosti.html">Novosti</a></li>
+            <li><a id="contact-info-resp" href="#">Kontakt</a></li>
+            <li><a id="nastavni-plan-resp" href="nastavniPlan.html">Nastavni plan</a></li>
+        </ul>
+    </header>
+
+    <div class="video-container">
+        <video class="video-bg" autoplay muted loop>
+            <source src="../SUPIT_-_projektni_zadatak_-_materijali_za_izradu/video/typingOnlaptop.mp4" type="video/mp4">
+        </video>
+
+        <h1 class="typewriter-container">
+            <span id="typewriter"></span>
+            <span id="cursor1">|</span>
+            <br>
+            <span id="zaiskri"></span>
+            <span id="cursor2">|</span>
+        </h1>
+    </div>
+
+    <div class="kontakt-container">
+        <h1>Kontaktirajte nas</h1>
+        <form action="https://www.fulek.com/mvc/supit/project-contact-form" method="get">
+
+            <label for="fullname.txt">Puno ime</label>
+            <input required class="validation" type="text" name="FullName" id="fullname.txt" minlength="5"
+                placeholder="Unesite ime i prezime...">
+
+            <label for="e-mail.txt">E-mail</label>
+            <input required class="validation" type="email" name="Email" id="e-mail.txt" minlength="5"
+                placeholder="Unesite e-mail...">
+
+            <label for="vaznost-poruke-opt">Važnost poruke</label>
+            <select name="Importance" id="vaznost-poruke-opt">
+                <option value="visoka">Visoka</option>
+                <option value="niska">Niska</option>
+            </select>
+
+            <label for="textarea.txt">Poruka</label>
+            <textarea class="txt" name="Message" id="poruka.txt"></textarea>
+
+            <label for="obavijesti" class="label-obavijesti">Želim primati obavijesti</label>
+            <input type="checkbox" id="obavijesti" name="ReceiveNewsletter">
+
+            <input class="posalji" type="submit" value="Pošalji">
+            <input class="odustani" type="button" value="Odustani">
+        </form>
+    </div>
+
+    <script src="../js/kontaktForma.js"></script>
+    <script src="../js/prvaStranica.js"></script>
+    <script src="../js/token.js"></script>
+    <script src="../js/ddmenu-jQquery.js"></script>
+</body>
+
+</html>

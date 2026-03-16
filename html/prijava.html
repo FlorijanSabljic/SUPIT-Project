@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Prijavi se</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+        integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+        crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/prijava.css">
+    <link rel="stylesheet" href="../css/kontaktForma.css">
+    <link rel="stylesheet" href="../css/footer.css">
+</head>
+
+<body>
+    <header class="header">
+        <ul class="header-menu header-menu-left">
+            <li><a href="prijava.html">Prijavi se</a></li>
+            <li><a href="prvaStranica.html">Početna</a></li>
+            <li><a href="oNama.html">O nama</a></li>
+            <li><a href="novosti.html">Novosti</a></li>
+            <li><a id="contact-info" href="#">Kontakt</a></li>
+            <li><a id="nastavni-plan" href="nastavniPlan.html">Nastavni plan</a></li>
+        </ul>
+        
+        <button class="ddmenu-left ddmenu d-lg-none">Open</button>
+        
+        <ul class="ddmenu-left-resp">
+            <li><button class="ddmenu-left-close">Close</button></li>
+            <li><a href="prijava.html">Prijavi se</a></li>
+            <li><a href="prvaStranica.html">Početna</a></li>
+            <li><a href="oNama.html">O nama</a></li>
+            <li><a href="novosti.html">Novosti</a></li>
+            <li><a id="contact-info-resp" href="#">Kontakt</a></li>
+            <li><a id="nastavni-plan-resp" href="nastavniPlan.html">Nastavni plan</a></li>
+        </ul>
+    </header>
+
+    <div class="log-reg-background">
+        <div class="log-reg-container log">
+            <form class="log-reg-form" action="https://www.fulek.com/data/api/user/login" method="post">
+                <div>
+                    <h1>Prijava korisnika</h1>
+                </div>
+                <label for="username.txt">Korisničko ime</label>
+                <input required type="text" name="username" id="username-log.txt" minlength="8"
+                    placeholder="Username...">
+                    <label for="password.txt">Lozinka</label>
+                <input required type="password" name="password" id="password-log.txt" minlength="4"
+                    placeholder="Password...">
+                    <button type="button">Prijavi se</button>
+                    <p>Nemaš račun?<strong id="registration-btn">Registriraj se</strong></p>
+                </form>
+            </div>
+            
+            
+            <div class="log-reg-container reg">
+                <form class="log-reg-form" action="https://www.fulek.com/data/api/user/login" method="post">
+                    <div>
+                        <h1>Registracija korisnika</h1>
+                    </div>
+                <label for="username.txt">Korisničko ime</label>
+                <input required type="text" name="username" id="username-reg.txt" minlength="8"
+                placeholder="Username...">
+                <label for="password.txt">Lozinka</label>
+                <input required type="password" name="password" id="password-reg.txt" minlength="4"
+                placeholder="Password...">
+                <button type="button">Registriraj se</button>
+                <p><strong id="login-btn">Prijavi se</strong></p>
+            </form>
+        </div>
+    </div>
+
+    
+    
+    <div class="footer">
+        <p>Budi izvrstan u onom što voliš</p>
+        <p>Zaiskri</p>
+    </div>
+    
+    <div class="kontakt-container">
+        <h1>Kontaktirajte nas</h1>
+        <form action="https://www.fulek.com/mvc/supit/project-contact-form" method="get">
+            
+            <label for="fullname.txt">Puno ime</label>
+            <input required class="validation" type="text" name="FullName" id="fullname.txt" minlength="5"
+            placeholder="Unesite ime i prezime...">
+            
+            <label for="e-mail.txt">E-mail</label>
+            <input required class="validation" type="email" name="Email" id="e-mail.txt" minlength="5"
+            placeholder="Unesite e-mail...">
+            
+            <label for="vaznost-poruke-opt">Važnost poruke</label>
+            <select name="Importance" id="vaznost-poruke-opt">
+                <option value="visoka">Visoka</option>
+                <option value="niska">Niska</option>
+            </select>
+            
+            <label for="textarea.txt">Poruka</label>
+            <textarea class="txt" name="Message" id="poruka.txt"></textarea>
+            
+            <label for="obavijesti" class="label-obavijesti">Želim primati obavijesti</label>
+            <input type="checkbox" id="obavijesti" name="ReceiveNewsletter">
+
+            <input class="posalji" type="submit" value="Pošalji">
+            <input class="odustani" type="button" value="Odustani">
+        </form>
+    </div>
+    
+    <script src="../js/kontaktForma.js"></script>
+    <script src="../js/prijava.js"></script>
+    <script src="../js/token.js"></script>
+    <script src="../js/ddmenu-jQquery.js"></script>
+</body>
+
+</html>

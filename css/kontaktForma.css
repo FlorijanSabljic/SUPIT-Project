@@ -1,0 +1,117 @@
+/* KONTAKT FORMA */
+
+.kontakt-container {
+    height: auto;
+    width: clamp(30rem, 40vw, 80rem);
+    color: whitesmoke;
+    backdrop-filter: blur(1rem);
+    background-color: rgba(0, 0, 0, 0.638);
+    box-shadow: 0 0 2rem 3rem rgba(0, 0, 0, 0.5);
+    padding: .5rem;
+    border-radius: 1rem;
+    font-family: sans-serif;
+    display: none;
+    flex-wrap: wrap;
+    flex-direction: column;
+    border: .2rem solid white;
+
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 20;
+}
+
+.kontakt-container h1 {
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 2rem;
+}
+
+.kontakt-container form {
+    padding: 1rem;
+}
+
+.kontakt-container form>* {
+    display: block;
+}
+
+.kontakt-container .label-obavijesti {
+    display: inline;
+}
+
+.kontakt-container input:not(:nth-last-of-type(3), :nth-last-of-type(2), :nth-last-of-type(1)),
+select {
+    padding-inline: 2rem;
+    font-size: 1.6rem;
+    width: 100%;
+    height: 5rem;
+    border-radius: 3rem;
+    border: none;
+    margin-block: 2rem;
+    caret-color: rgba(65, 17, 222, 0.71);
+    caret-shape: underscore;
+}
+
+.kontakt-container textarea {
+    width: 100%;
+    height: 10rem;
+    margin-block: 1rem;
+    border-radius: .5rem;
+    padding: .5rem;
+    font-size: 1.6rem;
+}
+
+.kontakt-container form label {
+    font-size: 1.6rem;
+}
+
+.kontakt-container .posalji,
+.odustani {
+    width: 10rem;
+    height: 3.5rem;
+    padding: .5rem;
+    border-radius: 1rem;
+    color: white;
+    margin: 1rem auto;
+    border: .2rem solid rgba(255, 255, 255, 0.5);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.kontakt-container .posalji {
+    background-color: rgb(59, 102, 197);
+}
+
+.kontakt-container .posalji:hover {
+    transition: .3s ease;
+    background: transparent;
+    cursor: pointer;
+}
+
+.kontakt-container .odustani {
+    background-color: rgb(189, 69, 39);
+}
+
+.kontakt-container .odustani:hover {
+    transition: .3s ease;
+    background: transparent;
+    cursor: pointer;
+}
+
+.validation:not(:placeholder-shown):valid {
+    background-color: rgba(0, 128, 0, 0.295);
+    border: .2rem solid green;
+}
+
+.validation:not(:placeholder-shown):invalid {
+    background-color: rgba(255, 0, 0, 0.253);
+    border: .2rem solid red;
+}
+
+.validation:focus:valid {
+    background-color: rgba(255, 217, 0, 0.377);
+}
+
+.validation:focus:invalid {
+    background-color: rgba(255, 217, 0, 0.377);
+}

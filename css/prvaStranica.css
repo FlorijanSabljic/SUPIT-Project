@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: sans-serif;
+    overflow-x: hidden;
+    height: 100vh;
+}
+
+.video-container {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    margin-top: 10rem;
+    background-image: linear-gradient(45deg,
+            rgba(255, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.35),
+            rgba(255, 0, 0, 0.35));
+}
+
+.video-container .video-bg {
+    position: absolute;
+    z-index: -1;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-width: 100%;
+    min-height: 100%;
+}
+
+.typewriter-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    min-height: 20rem;
+}
+
+.typewriter-container #typewriter {
+    font-size: 6rem;
+}
+
+.typewriter-container #zaiskri {
+    font-size: 6rem;
+    color: rgb(155, 13, 13);
+}
+
+.typewriter-container #cursor1 {
+    font-size: 8rem;
+    animation: Blink 1s linear infinite;
+}
+
+.typewriter-container #cursor2 {
+    font-size: 8rem;
+    animation: Blink 1s linear infinite;
+    display: none;
+}
+
+@keyframes Blink {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}

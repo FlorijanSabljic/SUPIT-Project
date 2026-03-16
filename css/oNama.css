@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Pre:wght@400..700&family=Italianno&family=Oswald:wght@200..700&family=Playwrite+NL+Guides&family=Playwrite+US+Trad+Guides&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: sans-serif;
+    overflow-x: hidden;
+}
+
+:root {
+    --text-background: rgb(247, 242, 242);
+    --nv-item-border: rgba(198, 185, 185, 1);
+}
+
+.img-animation {
+    height: 0;
+    background-image: url('../SUPIT_-_projektni_zadatak_-_materijali_za_izradu/img/kampus-iz-zraka-min-1.jpg');
+    background-position: center;
+
+    animation: KampusAnimacija 500ms ease-out forwards;
+}
+
+.onama-animation {
+    height: 8rem;
+    width: 50%;
+    border-bottom: .35rem solid gold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: auto;
+    transform: translateY(10rem);
+
+    animation: ONamaAnimacijaNaslova 500ms ease-in forwards;
+}
+
+.onama-animation h1 {
+    font-size: 3rem;
+}
+
+.text-container {
+    min-height: 30rem;
+    background-color: var(--text-background);
+    transform: translateY(15rem);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-bottom: 20rem;
+    padding-block: 2rem;
+}
+
+.text-container p {
+    font-family: "Playwrite USA Traditional Guides";
+    font-size: 1.6rem;
+    font-style: italic;
+}
+
+.text-container .item {
+    width: 56%;
+    opacity: 0;
+
+    animation: TextDIVAnimacija 2000ms ease-out forwards;
+}
+
+body>h1 {
+    color: rgb(173, 51, 51);
+    font-size: 2.8rem;
+    transform: translateY(10rem);
+    text-align: center;
+}
+
+.emoji:nth-of-type(1)::before {
+    content: '⚡';
+    margin-right: .2rem;
+}
+
+.emoji:nth-of-type(2)::before {
+    content: '🕐';
+    margin-right: .2rem;
+}
+
+.emoji:nth-of-type(3)::before {
+    content: '👥';
+    margin-right: .2rem;
+}
+
+.emoji:nth-of-type(4)::before {
+    content: '🧭';
+    margin-right: .2rem;
+}
+
+.flex-container {
+    margin-top: -2rem;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.flex-container .flex-grid-item {
+    border: .1rem solid var(--nv-item-border);
+    padding: 1rem;
+    flex-basis: 25%;
+    flex-shrink: 1;
+    border-radius: 1rem;
+}
+
+.flex-container h1 {
+    border-bottom: .1rem solid var(--nv-item-border);
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    font-weight: 550;
+    font-size: 1.6rem;
+}
+
+.flex-container p {
+    color: gray;
+    font-size: 1.2rem;
+    line-height: 1.8rem;
+}
+
+.grid-container {
+    width: min(88%, 1224.08px);
+    display: grid;
+    justify-content: center;
+    grid-auto-rows: 1fr;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1rem;
+}
+
+.fc2 {
+    min-height: 70rem;
+    margin-bottom: -1rem;
+}
+
+.fc3 {
+    margin-top: 30rem;
+    min-height: 40rem;
+}
+
+.fc3 h1 {
+    min-height: 5.5rem;
+    font-size: 1.45rem;
+}
+
+.grid-container2 {
+    width: min(88%, 1336.89px);
+    display: grid;
+    justify-content: center;
+    grid-auto-rows: 1fr;
+    grid-template-columns: repeat(auto-fit, minmax(23rem, 1fr));
+    gap: 5rem;
+}
+
+.maps-container {
+    border: none;
+    margin-top: 20rem;
+    min-height: 95rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('../SUPIT_-_projektni_zadatak_-_materijali_za_izradu/img/AlgebraIzrezak.PNG'), linear-gradient(rgb(48, 44, 44), rgb(121, 115, 115), rgb(48, 44, 44));
+    background-blend-mode: soft-light;
+}
+
+.grid-container-maps {
+    min-height: 70rem;
+    width: 70%;
+
+    display: grid;
+    grid-template-rows: fit-content 30rem;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.grid-container-maps .item {
+    border: .1rem solid var(--nv-item-border);
+    padding: 2rem;
+}
+
+.grid-container-maps .item3 {
+    grid-column: 1/3;
+    padding: 0;
+}
+
+.grid-container-maps .item3 iframe {
+    height: 100%;
+    width: 100%;
+    cursor: pointer;
+}
+
+.grid-container-maps .i12 {
+    background-color: white;
+}
+
+.grid-container-maps .i12 h1 {
+    padding: 1rem;
+    font-size: 1.6rem;
+}
+
+.grid-container-maps .i12 p {
+    font-size: 1.2rem;
+    width: 60%;
+    margin: 1.8rem auto;
+}
+
+.item2 p:nth-of-type(2)::after {
+    content: 'ovdje';
+    color: rgb(50, 50, 162);
+    font-weight: bold;
+}
+
+@keyframes TextDIVAnimacija {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes ONamaAnimacijaNaslova {
+    to {
+        transform: translateY(1rem);
+    }
+}
+
+@keyframes KampusAnimacija {
+    to {
+        height: 35rem;
+    }
+}
+
+@media (width < 750px) {
+    .flex-container {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-inline: 7.5rem;
+    }
+}
+
+@media (width < 800px) {
+    .grid-container-maps {
+        grid-template-rows: fit-content fit-content 40rem;
+        grid-template-columns: minmax(25rem, 1fr);
+    }
+
+    .maps-container {
+        padding-block: 2rem;
+    }
+
+    .grid-container-maps .item3 {
+        grid-column: 1/1;
+    }
+}

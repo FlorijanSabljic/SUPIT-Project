@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: sans-serif;
+    overflow-x: hidden;
+}
+
+:root {
+    --text-background: rgb(247, 242, 242);
+    /* --nv-item-border: rgba(198, 185, 185, 1); */
+}
+
+.img-animation {
+    height: 0;
+    background-image: url('../SUPIT_-_projektni_zadatak_-_materijali_za_izradu/img/galerija1.jpg');
+    background-position: center top;
+    background-size: cover;
+    position: relative;
+
+    animation: SlikaAnimacija 500ms ease-out forwards;
+}
+
+.img-animation p {
+    color: white;
+    font-size: 3.5rem;
+    font-weight: bold;
+    z-index: 1;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.kazan2019-animation {
+    min-height: 8rem;
+    width: 50%;
+    border-bottom: .35rem solid gold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: auto;
+    transform: translateY(10rem);
+
+    animation: Kazan2019AnimacijaNaslova 500ms ease-in forwards;
+}
+
+.kazan2019-animation h1 {
+    font-size: 3rem;
+}
+
+.text {
+    font-size: 1.8rem;
+    width: 70%;
+    line-height: 3rem;
+    transform: translateY(10rem);
+    margin: auto;
+}
+
+.gallery-container {
+    margin-top: 20rem;
+    height: 48rem;
+
+    display: flex;
+    justify-content: center;
+}
+
+.grid-container-gallery {
+    height: 70rem;
+    width: 53rem;
+
+    display: grid;
+    grid-template-rows: 10rem 30rem;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.grid-container-gallery .item img {
+    width: 100%;
+    height: 100%;
+    opacity: 70%;
+    transition: all 300ms ease;
+}
+
+.grid-container-gallery .i12 {
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: box-shadow 300ms ease;
+}
+
+.grid-container-gallery .i12:hover {
+    box-shadow: 0 0 1rem .5rem rgb(175, 168, 168);
+}
+
+.grid-container-gallery .item img:hover {
+    opacity: 1;
+    cursor: pointer;
+    width: 120%;
+    height: 120%;
+
+}
+
+.grid-container-gallery .item3 {
+    grid-column: 1/3;
+}
+
+.grid-container-gallery .item3 video {
+    height: 100%;
+    width: 100%;
+}
+
+.slider-background {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 30;
+
+    display: none;
+}
+
+.slider-wrapper {
+    width: 70%;
+    height: 50%;
+    position: relative;
+}
+
+.slider-wrapper button {
+    width: 8rem;
+    font-size: 2.5rem;
+    height: 5rem;
+    color: rgba(255, 255, 255, 0.5);
+    border: .1rem solid transparent;
+    background-color: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.slider-wrapper button:hover {
+    transition: 300ms;
+    background-color: rgba(0, 0, 0, 0.8);
+    border: .1rem solid rgba(255, 255, 255, 0.5);
+    color: white;
+    cursor: pointer;
+}
+
+.btn-left {
+    left: 0;
+}
+
+.btn-right {
+    right: 0;
+}
+
+.images-slider {
+    height: 100%;
+    width: 100%;
+}
+
+.images-slider img {
+    width: 100%;
+    height: 100%;
+    display: none;
+
+}
+
+@keyframes Kazan2019AnimacijaNaslova {
+    to {
+        transform: translateY(1rem);
+    }
+}
+
+@keyframes SlikaAnimacija {
+    to {
+        height: 35rem;
+    }
+}

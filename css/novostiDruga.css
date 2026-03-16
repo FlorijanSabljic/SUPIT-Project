@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: sans-serif;
+    overflow-x: hidden;
+}
+
+.img-animation {
+    height: 0;
+    background-image: url('../SUPIT_-_projektni_zadatak_-_materijali_za_izradu/img/novost2.jpg');
+    background-position: center top;
+    background-size: cover;
+    position: relative;
+
+    animation: SlikaAnimacija 500ms ease-out forwards;
+}
+
+.img-animation p {
+    color: white;
+    font-size: 3.5rem;
+    font-weight: bold;
+    z-index: 1;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.stipendija-animation {
+    min-height: 8rem;
+    width: 50%;
+    border-bottom: .35rem solid gold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: auto;
+    transform: translateY(10rem);
+
+    animation: StipendijaAnimacijaNaslova 500ms ease-in forwards;
+}
+
+.stipendija-animation h1 {
+    font-size: 3rem;
+}
+
+.text {
+    font-size: 1.8rem;
+    width: 70%;
+    line-height: 3rem;
+    transform: translateY(10rem);
+    margin: auto;
+}
+
+.footer {
+    height: 20rem;
+    background-image: url('../../SUPIT_-_projektni_zadatak_-_materijali_za_izradu/img/zaiskri-bg.jpg');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+
+    transform: translateY(15rem);
+}
+
+.footer p {
+    color: white;
+    text-transform: uppercase;
+    font-size: 5rem;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.footer p:last-of-type {
+    color: rgb(215, 93, 93);
+}
+
+@keyframes StipendijaAnimacijaNaslova {
+    to {
+        transform: translateY(1rem);
+    }
+}
+
+@keyframes SlikaAnimacija {
+    to {
+        height: 35rem;
+    }
+}

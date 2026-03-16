@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: sans-serif;
+    overflow-x: hidden;
+    width: 100dvw;
+}
+
+.onama-animation {
+    min-height: 8rem;
+    width: 50%;
+    border-bottom: .35rem solid gold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: auto;
+    transform: translateY(15rem);
+
+    animation: ONamaAnimacijaNaslova 500ms ease-in forwards;
+}
+
+.onama-animation h1 {
+    font-size: 3rem;
+}
+
+.container-for-grid {
+    margin: 20rem 5rem;
+    min-height: 20rem;
+}
+
+.nastavni-plan-container {
+    min-height: 24rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(40rem, 1fr));
+    grid-template-rows: auto;
+    gap: 2rem;
+}
+
+.nastavni-plan-forma form {
+    width: 100%;
+}
+
+.nastavni-plan-container form>* {
+    display: block;
+    margin-top: 2rem;
+    width: 100%;
+}
+
+.nastavni-plan-container form input {
+    padding: 1rem;
+    border-radius: 1rem;
+    box-shadow: 0 0 1rem .5rem lightskyblue;
+    width: 100%;
+}
+
+.nastavni-plan-container form label {
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-transform: uppercase;
+
+}
+
+.nastavni-plan-forma .add-subject {
+    width: auto;
+    padding: 1rem;
+    border: .2rem solid white;
+    background-color: lightskyblue;
+    border-radius: 1rem;
+}
+
+.nastavni-plan-forma form .add-subject:hover {
+    cursor: pointer;
+}
+
+.add-list {
+    width: 100%;
+    height: 100%;
+}
+
+.heading-list-item {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    list-style: none;
+    font-size: 1rem;
+    font-size: clamp(0.75rem, 0.5732rem + 0.5658vw, 1.25rem);
+}
+
+.heading-list-item>div {
+    padding: .5rem;
+    font-weight: bold;
+    border-block: .1rem solid #7c7878;
+}
+
+.heading-list-item>div:last-child {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr 1fr 2fr 1fr 1fr 2fr;
+}
+
+.heading-list-item>div:last-child div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.subjects-container {
+    width: 100%;
+    list-style: none;
+}
+
+.subjects-container .subjects {
+    width: 100%;
+}
+
+.subjects-container .subjects .subject-item {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    font-size: clamp(0.75rem, 0.5732rem + 0.5658vw, 1.25rem);
+}
+
+.subjects .subject-item:nth-child(2n - 1) {
+    background-color: #eee7e7b7;
+}
+
+.subject-item>div {
+    padding: .5rem;
+}
+
+.subject-item>div:last-child {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr 1fr 2fr 1fr 3fr;
+}
+
+.subject-item>div:last-child div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.subject-item .delete-subject {
+    margin-right: 1rem;
+    padding: .5rem;
+    background-color: rgba(189, 49, 49, 0.856);
+    color: white;
+    border: .1rem solid transparent;
+}
+
+.subject-item .delete-subject:hover {
+    cursor: pointer;
+    color: rgba(189, 49, 49, 0.856);
+    transition: 300ms;
+    background: transparent;
+    border: .1rem solid rgba(189, 49, 49, 0.856);
+}
+
+.total {
+    border-top: .3rem solid black;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    font-size: clamp(0.75rem, 0.5732rem + 0.5658vw, 1.25rem);
+}
+
+.total div {
+    padding: .5rem;
+    font-weight: bold;
+}
+
+.total div:first-child {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.total div:last-child {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr 1fr 2fr 1fr 3fr;
+}
+
+.total div:last-child div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.first-last-item {
+    display: none;
+}
+
+@media (width < 700px) {
+    .delete-subject {
+        font-size: 90%;
+    }
+}
+
+@keyframes ONamaAnimacijaNaslova {
+    to {
+        transform: translateY(11rem);
+    }
+}
